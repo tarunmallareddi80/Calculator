@@ -1,0 +1,72 @@
+/* Sets up the entire page: White background and Centering */
+body {
+    display: flex;             /* Use Flexbox */
+    justify-content: center;   /* Center horizontally */
+    align-items: center;       /* Center vertically */
+    min-height: 100vh;         /* Take full viewport height */
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Light grey body background for contrast */
+}
+
+/* Calculator Container */
+.calculator {
+    background-color: white; /* Your requested white background */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    width: 300px;
+}
+
+/* Display/Input field */
+#display {
+    width: 100%;
+    height: 50px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: right;
+    font-size: 2em;
+    box-sizing: border-box; 
+    outline: none;
+}
+
+/* Button layout container using CSS Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    gap: 10px;
+}
+
+/* General button styling */
+button {
+    padding: 15px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #eee;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+/* Equals button styling */
+.equals {
+    background-color: #ff9800;
+    color: white;
+}
+
+.equals:hover {
+    background-color: #f57c00;
+}
+
+/* Zero button styling to span two columns */
+.zero {
+    grid-column: span 2; 
+}
